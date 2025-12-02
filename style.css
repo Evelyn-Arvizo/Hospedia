@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f7f3fb;
+}
+
+.inicio {
+    height: 95vh; /* o 100vh si quieres pantalla completa */
+    background-image: url('img/POINICIO.avif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Encabezado */
+header {
+    background: #422680;
+    color: white;
+    padding: 15px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cuadro {
+    width: 20px;
+    height: 20px;
+    background: #F54952;
+    border-radius: 4px;
+}
+
+/* Contenedores */
+.principal, .contenido, .formulario {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0px 0px 5px #ccc;
+}
+
+/* Tarjetas */
+.lugar {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 15px;
+    box-shadow: 0 0 5px #ddd;
+}
+
+.lugar img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* Botones */
+button {
+    background: #AE2D68;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #F54952;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+
+
+
+
+
+
+
+
